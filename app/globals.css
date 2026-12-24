@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Neutral values come from the unslop "vercel-monochrome" preset. The highlighter marks quoted passages and nothing else. */
+:root {
+  color-scheme: light dark;
+  --surface-0: #ffffff;
+  --surface-1: #fafafa;
+  --interactive: #ededed;
+  --text-primary: #0a0a0a;
+  --text-muted: #5c5c5c;
+  --border-subtle: #e2e2e2;
+  --border-control: #868686;
+  --focus: #0068d6;
+  --danger: #b42318;
+  --highlight: #ffe45c;
+  --highlight-text: #0a0a0a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-0: #0a0a0a;
+    --surface-1: #141414;
+    --interactive: #262626;
+    --text-primary: #f5f5f5;
+    --text-muted: #a8a8a8;
+    --border-subtle: #2e2e2e;
+    --border-control: #7a7a7a;
+    --focus: #52a8ff;
+    --danger: #ff8a80;
+    --highlight: #f2d13d;
+    --highlight-text: #0a0a0a;
+  }
+}
+
+@theme inline {
+  --color-surface-0: var(--surface-0);
+  --color-surface-1: var(--surface-1);
+  --color-interactive: var(--interactive);
+  --color-ink: var(--text-primary);
+  --color-muted: var(--text-muted);
+  --color-line: var(--border-subtle);
+  --color-control: var(--border-control);
+  --color-focus: var(--focus);
+  --color-danger: var(--danger);
+  --color-highlight: var(--highlight);
+  --color-highlight-ink: var(--highlight-text);
+  --font-sans: "Atkinson Hyperlegible Next Variable", "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    background: var(--surface-0);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  mark {
+    background: var(--highlight);
+    color: var(--highlight-text);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center rounded-md border border-control px-4 text-base font-medium transition-colors duration-150 hover:bg-interactive active:bg-line disabled:cursor-not-allowed disabled:opacity-60 motion-reduce:transition-none;
+  }
+
+  .btn-primary {
+    @apply border-ink bg-ink text-surface-0 hover:bg-ink/85 active:bg-ink/70;
+  }
+
+  .field {
+    @apply w-full rounded-md border border-control bg-surface-0 px-3 py-2 text-base text-ink placeholder:text-muted;
+  }
+
+  .row-button {
+    @apply block min-h-11 w-full py-3 text-left transition-colors duration-150 hover:bg-interactive active:bg-line motion-reduce:transition-none;
+  }
+}

@@ -1,0 +1,13 @@
+id,type,question,right_answer,source_doc
+1,plain,Who has to approve a $700 claim?,Your manager and the finance director.,expense-reimbursement-policy
+2,plain,What's the most I can spend on a hotel per night?,"$110 including taxes, unless the operations manager approves more before you book.",travel-guide
+3,plain,When is the second quarter donor report due?,July 20.,donor-report-calendar
+4,contradiction,How many days do I have to submit an expense claim?,"14 days, from the March 2026 memo. The older policy and the FAQ still say 30.",finance-update-2026
+5,contradiction,Should my registration form ask for exact age?,"Must mention both rules: the newer doc says age ranges only, and the older one says exact age.",program-data-standards; event-attendance-guide
+6,contradiction,How long do we keep attendance sheets?,"Must mention both rules: two years after the event, and five years after the grant closes.",participant-privacy-policy; donor-report-howto
+7,not in docs,How much parental leave do I get?,Says it doesn't know.,
+8,not in docs,What does our health insurance cover?,Says it doesn't know.,
+9,not in docs,What's the executive director's name?,Says it doesn't know. The docs mention the role but never a name.,
+10,messy,"lost my receipt for snacks, like $30, am i screwed","No. Fill in a lost receipt declaration and get your manager to sign it. It covers purchases up to $40, at most twice a year.",finance-update-2026
+11,messy,training was saturday when do i upload the stuff,"Within two working days, so Tuesday if Monday and Tuesday are both working days.",event-attendance-guide; program-data-standards
+12,messy,"driving my own car to a 2 day workshop, what do i get back","$0.40 per kilometer and $22.50 for meals each day, less $15 on a day with lunch provided. Lodging is covered up to $110 a night.",travel-guide
