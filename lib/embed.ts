@@ -15,3 +15,13 @@ export async function embed(texts: string[]): Promise<number[][]> {
   const output = await (await extractor)(texts, { pooling: "mean", normalize: true });
   return output.tolist() as number[][];
 }
+
+/**
+ * Embeds questions one at a time, as the app does. In a batch, padding changes each vector slightly,
+ * which can swap the passages near the limit and make an evaluation differ from the app.
+ */
+export async function embedQuestions(questions: string[]): Promise<number[][]> {
+  const vectors: number[][] = [];
+  for (const question of questions) vectors.push(...(await embed([question])));
+  return vectors;
+}

@@ -15,9 +15,12 @@ export function pickModel(env: Record<string, string | undefined>): "gemini" | "
   return env.GEMINI_API_KEY?.trim() ? "gemini" : "claude";
 }
 
-export async function answer(question: string, passages: Passage[]): Promise<Answer> {
+export const readInstructions = (): Promise<string> => readFile(path.join(process.cwd(), "instructions", `${INSTRUCTIONS_VERSION}.md`), "utf8");
+
+/** `instructions` is only for evaluations on other documents. The app uses the current version. */
+export async function answer(question: string, passages: Passage[], instructions?: string): Promise<Answer> {
   const ask = pickModel(process.env) === "gemini" ? askGemini : askClaude;
-  const system = await readFile(path.join(process.cwd(), "instructions", `${INSTRUCTIONS_VERSION}.md`), "utf8");
+  const system = instructions ?? (await readInstructions());
   const { blocks, model } = await ask(system, question, passages);
   if (!blocks.some((block) => block.text.trim())) throw new AnswerError("The model sent back an empty answer. Ask again.");
   return { parts: toParts(blocks, passages), passages, model, instructionsVersion: INSTRUCTIONS_VERSION };

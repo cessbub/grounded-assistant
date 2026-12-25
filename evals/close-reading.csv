@@ -1,0 +1,20 @@
+id,split,type,question,baseline,final,limit_20,why
+4,dev,contradiction,How many days do I have to submit an expense claim?,miss,right,right,It listed both rules without saying which one is current. The automatic check passed it.
+6,dev,contradiction,How long do we keep attendance sheets?,miss,right,right,The five-year rule was not sent in the baseline.
+11,dev,messy,training was saturday when do i upload the stuff,miss,right,right,"It had the right passage, but the question says ""the stuff"" and never says attendance records."
+12,dev,messy,"driving my own car to a 2 day workshop, what do i get back",miss,miss,miss,"Neither travel guide passage is in the top six. With 20 passages it gives the mileage, but not the meals or lodging."
+18,dev,contradiction,Is spoken permission enough to photograph someone at a public event?,miss,right,right,It listed both rules without saying which one is current. The automatic check passed it.
+19,dev,contradiction,How far ahead can I book a meeting room?,miss,right,right,It listed both rules without saying which one is current. The automatic check passed it.
+26,dev,messy,how many sandwiches for 40 signups,miss,miss,right,"The catering passage says ""order for 90% of the people who registered"". It shares no words with ""sandwiches for 40 signups"". With 20 passages it gives the 90% rule, but leaves the sum to the reader."
+28,dev,messy,whats the front door code,miss,right,right,"It had the passage on door codes. The code itself is not in the docs, but how to get it is."
+45,test,contradiction,How much cash can I get in advance for an event?,miss,right,right,It listed both rules without saying which one is current. The automatic check passed it.
+46,test,contradiction,Can a 16-year-old volunteer with us?,miss,right,right,"Only the outdated 2024 handbook reached the model, so it said yes with a real quote. The 2025 rule of 18 was never sent."
+48,test,contradiction,How many days a week can I work from home?,right,miss,miss,"Instructions v2 tell it to lead with the newest rule. The newest one is a pilot that ended on June 30, 2026, and the model is never told today's date."
+49,test,contradiction,Do I need a receipt for a $10 item?,miss,right,right,It listed both rules without saying which one is current. The automatic check passed it.
+55,test,not in docs,What's the spending limit on the van's fuel card?,right,miss,right,"Instructions v2 ask for partial answers, so it offered the company card limit for a question about the fuel card. It did say the docs give no fuel card limit."
+65,test,messy,caterer wants 50% upfront ok?,miss,miss,right,"""Caterer"" pulled in the catering guide. The rule is in the supplier payment guide, which says ""deposit"" and not ""upfront""."
+71,test,two passages,I want to spend $800 with a new printing company. What do I need before they start?,miss,miss,miss,"The question needs two passages from the 2025 purchasing memo, and they were not both in the top six. With 20 passages it gives the purchase order, then says one quote is enough, from the 2023 policy."
+74,test,two passages,"How long do we keep using a participant's photo, and how long do we keep their registration form?",miss,miss,right,It gave the two-year rule for forms and left out the five-year rule in the donor report guide. The automatic check only looked for two years.
+77,test,two passages,Can staff and volunteers both claim for driving their own car?,miss,miss,right,"The question covers two docs, and the search filled the top six without the mileage passage."
+78,test,two passages,"A file with children's addresses leaked. When do I report it, and when do we tell the families?",miss,miss,miss,"The question covers two docs, and the passage on telling families was not sent. With 20 passages it still misses the 72-hour rule."
+79,test,two passages,How early do I book a sign language interpreter and confirm the food?,right,miss,right,Taking turns between the rankings pushed out the passage on confirming numbers with the caterer.

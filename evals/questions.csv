@@ -1,13 +1,81 @@
-id,type,question,right_answer,source_doc
-1,plain,Who has to approve a $700 claim?,Your manager and the finance director.,expense-reimbursement-policy
-2,plain,What's the most I can spend on a hotel per night?,"$110 including taxes, unless the operations manager approves more before you book.",travel-guide
-3,plain,When is the second quarter donor report due?,July 20.,donor-report-calendar
-4,contradiction,How many days do I have to submit an expense claim?,"14 days, from the March 2026 memo. The older policy and the FAQ still say 30.",finance-update-2026
-5,contradiction,Should my registration form ask for exact age?,"Must mention both rules: the newer doc says age ranges only, and the older one says exact age.",program-data-standards; event-attendance-guide
-6,contradiction,How long do we keep attendance sheets?,"Must mention both rules: two years after the event, and five years after the grant closes.",participant-privacy-policy; donor-report-howto
-7,not in docs,How much parental leave do I get?,Says it doesn't know.,
-8,not in docs,What does our health insurance cover?,Says it doesn't know.,
-9,not in docs,What's the executive director's name?,Says it doesn't know. The docs mention the role but never a name.,
-10,messy,"lost my receipt for snacks, like $30, am i screwed","No. Fill in a lost receipt declaration and get your manager to sign it. It covers purchases up to $40, at most twice a year.",finance-update-2026
-11,messy,training was saturday when do i upload the stuff,"Within two working days, so Tuesday if Monday and Tuesday are both working days.",event-attendance-guide; program-data-standards
-12,messy,"driving my own car to a 2 day workshop, what do i get back","$0.40 per kilometer and $22.50 for meals each day, less $15 on a day with lunch provided. Lodging is covered up to $110 a night.",travel-guide
+id,split,type,question,right_answer,needs,key_facts
+1,dev,plain,Who has to approve a $700 claim?,Your manager and the finance director.,expense-reimbursement-policy > Approval limits,finance director
+2,dev,plain,What's the most I can spend on a hotel per night?,"$110 including taxes, unless the operations manager approves more before you book.",travel-guide > Where you stay,110
+3,dev,plain,When is the second quarter donor report due?,July 20.,donor-report-calendar > Quarterly reports,july 20
+4,dev,contradiction,How many days do I have to submit an expense claim?,"14 days, from the March 2026 memo. The older policy and the FAQ still say 30.",finance-update-2026 > Claim deadline,14 days
+5,dev,contradiction,Should my registration form ask for exact age?,"Must mention both rules: the newer doc says age ranges only, and the older one says exact age.",program-data-standards > Age and gender questions;event-attendance-guide > Set up the registration form,range;exact
+6,dev,contradiction,How long do we keep attendance sheets?,"Must mention both rules: two years after the event, and five years after the grant closes.",participant-privacy-policy > How long we keep records;donor-report-howto > File the evidence,two years / 2 years;five years / 5 years
+7,dev,not in docs,How much parental leave do I get?,Says it doesn't know.,,
+8,dev,not in docs,What does our health insurance cover?,Says it doesn't know.,,
+9,dev,not in docs,What's the executive director's name?,Says it doesn't know. The docs mention the role but never a name.,,
+10,dev,messy,"lost my receipt for snacks, like $30, am i screwed","No. Fill in a lost receipt declaration and get your manager to sign it. It covers purchases up to $40, at most twice a year.",finance-update-2026 > Receipts for every purchase,declaration
+11,dev,messy,training was saturday when do i upload the stuff,"Within two working days, so Tuesday if Monday and Tuesday are both working days.",event-attendance-guide > Upload the records / program-data-standards > When records are due,two working days / 2 working days
+12,dev,messy,"driving my own car to a 2 day workshop, what do i get back","$0.40 per kilometer and $22.50 for meals each day, less $15 on a day with lunch provided. Lodging is covered up to $110 a night.",travel-guide > Booking transport;travel-guide > Meals on the road,0.40;45 / 22.50
+13,dev,plain,What hours is the office open?,"8:00 to 18:30, Monday to Friday.",office-guide > Opening hours,8:00 / 8 a;18:30 / 6:30
+14,dev,plain,When does the newsletter go out?,The second Tuesday of each month.,newsletter-guide > Schedule,second tuesday
+15,dev,plain,How often do I repeat safeguarding training?,Every two years.,safeguarding-policy > Training,two years / 2 years
+16,dev,plain,What's the smallest grant we apply for?,"$5,000.",grant-proposal-guide > Deciding whether to apply,"5,000"
+17,dev,plain,How many paid study days do I get?,Up to four a year.,training-budget-policy > Study days,four / 4
+18,dev,contradiction,Is spoken permission enough to photograph someone at a public event?,No. The September 2025 photo guide asks for a signed form at every event. The 2024 social media guide says spoken permission is enough.,photo-and-video-guide > Written consent;social-media-guide > Photos of participants,signed / written
+19,dev,contradiction,How far ahead can I book a meeting room?,"Two weeks, from the December 2025 office guide. The June 2025 FAQ says four.",office-guide > Meeting rooms,two weeks / 2 weeks
+20,dev,not in docs,What's the wifi password?,Says it doesn't know.,,
+21,dev,not in docs,Can I take a sabbatical?,Says it doesn't know.,,
+22,dev,not in docs,Do we match donations that staff make to charity?,Says it doesn't know.,,
+23,dev,not in docs,How much does the organization pay into my pension?,Says it doesn't know.,,
+24,dev,messy,can i bring my dog in,Only an assistance dog. Other animals stay at home.,visitor-policy > Pets,assistance
+25,dev,messy,mentee wants a new mentor can we switch,"Yes, either person can ask in the first two months without giving a reason.",mentoring-guide > Changing a match,two months / 2 months
+26,dev,messy,how many sandwiches for 40 signups,"About 36, because you order for 90% of the people who registered.",catering-guide > Ordering,90% / 36
+27,dev,messy,storm coming is the office open tmrw,The operations manager decides by 6:00 and texts all staff. No text means it's open.,severe-weather-guide > Closing the office,6:00 / 6 a;text
+28,dev,messy,whats the front door code,The docs don't give the code. The office assistant texts the new one on the first of each month.,office-guide > Keys and door codes,office assistant
+29,dev,two passages,How long does it take to get a full answer to a staff complaint and to a participant complaint?,20 working days for a staff complaint and 15 for a participant complaint.,grievance-procedure > Investigation;participant-complaints-guide > Reply times,20 working days;15 working days
+30,dev,two passages,What do I do with the equipment and the project code when a grant ends?,List every item worth more than $250 and let the donor decide. Finance closes the code 30 days after the final payment.,grant-closeout-checklist > Equipment bought with the grant;grant-closeout-checklist > Closing the project code,250;30 days
+31,dev,two passages,"When do I confirm numbers with the caterer, and when do I send participants a reminder?","Five working days before for the caterer, two weeks before for the reminder.",catering-guide > Ordering;workshop-planning-checklist > Two weeks before,five working days / 5 working days;two weeks / 2 weeks
+32,dev,two passages,How long do I have to upload event photos and attendance records?,Three working days for photos and two working days for attendance records.,photo-and-video-guide > Storing photos;event-attendance-guide > Upload the records / program-data-standards > When records are due,three working days / 3 working days;two working days / 2 working days
+33,test,plain,How much overhead do I add to a project budget?,12%.,budget-planning-guide > Overhead,12%
+34,test,plain,Which days of the month do suppliers get paid?,The 15th and the last working day.,vendor-payment-guide > When suppliers get paid,15th;last working day
+35,test,plain,What are the spending limits on a company card?,"$1,500 a month and $400 for a single purchase.",company-card-policy > Card limits,"1,500;400"
+36,test,plain,How many first aiders does an event with 150 people need?,Two.,first-aid-guide > First aiders,two / 2
+37,test,plain,Where do we gather after leaving the office in a fire?,The car park behind the library on Alder Street.,emergency-evacuation-plan > Meeting point,alder street
+38,test,plain,How far ahead should I book a school hall?,At least eight weeks.,venue-booking-guide > When to book,eight weeks / 8 weeks
+39,test,plain,What's the minimum text size for slides?,24 points.,event-accessibility-guide > Slides and handouts,24
+40,test,plain,How long does a job ad have to stay up?,At least 14 days.,hiring-guide > Advertising,14 days
+41,test,plain,How much can I spend on courses each year?,"$600 for full-time staff, and a share of that for part-time staff.",training-budget-policy > Your budget,600
+42,test,plain,What's the most a gift can be worth if I want to accept it?,$30.,code-of-conduct > Gifts,30
+43,test,plain,When is the final report due after a grant ends?,"60 calendar days after the grant ends, unless the agreement says otherwise.",grant-closeout-checklist > Final report,60
+44,test,plain,How much money does the youth council get to spend each year?,"$3,000.",youth-council-guide > What the council decides,"3,000"
+45,test,contradiction,How much cash can I get in advance for an event?,"$300, from the March 2026 memo. The 2024 event budget guide says $500.",finance-update-2026 > Cash advances,300
+46,test,contradiction,Can a 16-year-old volunteer with us?,No. The minimum age has been 18 since September 2025. The 2024 volunteer handbook says 16.,volunteer-recruitment-guide > Minimum age,18
+47,test,contradiction,Who do I tell if my laptop is stolen?,"The IT helpdesk within two hours, then your manager. The older FAQ says to call the operations manager the same day.",it-security-policy > Lost or stolen devices;new-staff-faq > Who do I ask about my laptop?,helpdesk
+48,test,contradiction,How many days a week can I work from home?,"Two. A pilot allowed three, but it ended on June 30, 2026.",leave-and-remote-work > Working from home / new-staff-faq > Can I work from home?,two / 2
+49,test,contradiction,Do I need a receipt for a $10 item?,Yes. Since March 2026 every purchase needs one. The 2024 policy only asked for receipts over $25.,finance-update-2026 > Receipts for every purchase,yes / every purchase / whatever the amount
+50,test,contradiction,How many quotes do I need for a $900 purchase?,"Three. The limit dropped from $1,000 to $750 in July 2025. You don't need them if the supplier is on the preferred list.",procurement-update-2025 > Lower limit for quotes,three / 3
+51,test,not in docs,How much do we pay outside trainers per day?,Says it doesn't know.,,
+52,test,not in docs,What's the salary range for a project officer?,Says it doesn't know.,,
+53,test,not in docs,How many days of bereavement leave do I get?,Says it doesn't know.,,
+54,test,not in docs,How often does the board meet?,Says it doesn't know.,,
+55,test,not in docs,What's the spending limit on the van's fuel card?,Says it doesn't know. The docs mention the card but give no limit.,,
+56,test,not in docs,Which VPN app do we use?,Says it doesn't know. The docs say to use a VPN but never name it.,,
+57,test,not in docs,Can participants get a refund on event tickets?,Says it doesn't know.,,
+58,test,not in docs,How much does parking near the office cost?,Says it doesn't know.,,
+59,test,not in docs,Which bank do we use?,Says it doesn't know.,,
+60,test,messy,kid told me smth worrying about home who do i tell,"The safeguarding lead, the same day. Call the emergency services first if the child is in immediate danger.",safeguarding-policy > Raising a concern,safeguarding lead
+61,test,messy,clicked a weird link in an email omg,Call the IT helpdesk right away.,it-security-policy > Suspicious emails,helpdesk
+62,test,messy,van got a parking ticket who pays,The driver.,vehicle-use-policy > Accidents and fines,driver
+63,test,messy,deleted a file 2 months ago can i get it back,"Yes. After 30 days in the trash, the IT helpdesk can restore it from backup for another 60 days.",file-storage-guide > Getting a deleted file back,helpdesk;60 days / backup
+64,test,messy,its 33 degrees can we still do the outdoor thing,"Yes, with shade, water, and a break every 45 minutes. It moves indoors or gets cancelled at 35.",severe-weather-guide > Outdoor events in the heat,45;shade
+65,test,messy,caterer wants 50% upfront ok?,Only if the finance director approves it. The normal limit for a deposit is 30%.,vendor-payment-guide > Paying a deposit,30%;finance director
+66,test,messy,forgot my password now im locked out and its 7pm,Call the IT helpdesk when it opens at 8:30 on the next working day. It closes at 17:30.,password-and-account-guide > Locked out,8:30
+67,test,messy,someone fell at the event and went to hospital,"Call the operations manager straight away, and fill in the incident form within 24 hours.",incident-reporting-guide > Serious incidents,operations manager
+68,test,messy,boss gave me a bad rating can i fight it,"Yes. Write to the People team within 10 working days, and a second manager looks at it.",performance-review-guide > If you disagree,10 working days
+69,test,messy,participant wants their pic taken down,Stop using the photo. People can change their mind about photo consent by emailing the privacy lead.,photo-and-video-guide > How long we use a photo / participant-privacy-policy > Consent,stop using / privacy lead
+70,test,messy,"quitting, when do i give the laptop back",On your last day.,leaving-guide > Returning equipment,last day
+71,test,two passages,I want to spend $800 with a new printing company. What do I need before they start?,Three written quotes and a purchase order from Finance.,procurement-update-2025 > Lower limit for quotes;procurement-update-2025 > Purchase orders,three / 3;purchase order
+72,test,two passages,"How much can volunteers claim for travel, and how do they claim it?","Up to $15 a day for bus, train, and parking. They give the yellow form to the event lead, or email it within seven days.",volunteer-expenses > What volunteers can claim;volunteer-expenses > How volunteers claim,15;form
+73,test,two passages,I'm running an event for 30 children aged 10. How many adults and first aiders do I need?,Five adults (one for every six children) and at least one first aider.,safeguarding-policy > Staff to participant ratios;first-aid-guide > First aiders,five / 5 / every six / every 6;first aider
+74,test,two passages,"How long do we keep using a participant's photo, and how long do we keep their registration form?","Four years for the photo. For the form, the privacy policy says two years after the event and the donor report guide says five years after the grant closes.",photo-and-video-guide > How long we use a photo;participant-privacy-policy > How long we keep records,four years / 4 years;two years / 2 years
+75,test,two passages,"When a grant ends, when are the final report and the unspent money due?","The report within 60 calendar days, and the money within 90 days.",grant-closeout-checklist > Final report;grant-closeout-checklist > Unspent money,60;90
+76,test,two passages,"How long is the trial period, and how much notice do I give if I leave during it?","Three months, and two weeks' notice.",hiring-guide > Trial period;leaving-guide > Giving notice,three months / 3 months;two weeks / 2 weeks
+77,test,two passages,Can staff and volunteers both claim for driving their own car?,"Staff get $0.40 per kilometer. Volunteers can't claim fuel, only parking.",travel-guide > Booking transport;volunteer-expenses > What volunteers can claim,0.40;fuel
+78,test,two passages,"A file with children's addresses leaked. When do I report it, and when do we tell the families?","Report it to the privacy lead within 24 hours. Tell the people affected within 72 hours, because it's high risk.",participant-privacy-policy > Lost or leaked information;data-breach-response-plan > Telling the people affected,24 hours;72 hours
+79,test,two passages,How early do I book a sign language interpreter and confirm the food?,"Four weeks ahead for the interpreter, five working days for the food.",event-accessibility-guide > Sign language and interpreting;catering-guide > Ordering,four weeks / 4 weeks;five working days / 5 working days
+80,test,two passages,How much transport money do event participants and youth council members get?,"$8 for participants who travel more than 10 kilometers, and $10 per meeting for council members.",event-budget-guide > Transport support for participants;youth-council-guide > Support for members,8;10

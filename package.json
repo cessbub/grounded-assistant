@@ -9,6 +9,10 @@
   "scripts": {
     "ingest": "tsx scripts/ingest.ts",
     "search": "tsx scripts/search.ts",
+    "eval": "tsx scripts/eval-search.ts",
+    "eval:answers": "tsx scripts/eval-answers.ts",
+    "eval:limit": "tsx --env-file=.env.local scripts/eval-limit.ts",
+    "eval:kaggle": "tsx --env-file=.env.local scripts/eval-kaggle.ts",
     "draw": "tsx scripts/draw-embeddings.ts",
     "predev": "npm run ingest",
     "dev": "next dev -H 127.0.0.1 -p 3020",

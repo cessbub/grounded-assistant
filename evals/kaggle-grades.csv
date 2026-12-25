@@ -1,0 +1,121 @@
+id,document,question,old_splitter_6,new_splitter_6,new_splitter_20,headings_20,why
+one passage 1,0,What do keybullet kin drop?,right,right,right,right,
+one passage 2,0,What kind of gun does the bandana bullet kin use?,right,right,right,right,
+one passage 3,1,What do the giants look like?,not scored,not scored,not scored,not scored,"The dataset's answer describes giants, and the document it points to never mentions them."
+one passage 4,1,What happens on day 2?,right,right,right,right,
+one passage 5,2,What were the requirements for the project?,partial,partial,right,right,Gave the vector database requirements. The passage with the project requirements was not sent.
+one passage 6,2,What data did was used to test the prototype?,right,right,right,right,
+one passage 7,3,How do the data storage options compare?,right,right,right,right,
+one passage 8,3,When was UTF-8 support added for European languages?,wrong,wrong,wrong,right,"Named the older version. The passage was sent without its version heading, and it names the next version down. With headings: names v0.2.7."
+one passage 9,4,How do I make a button?,right,right,right,right,
+one passage 10,4,When might I use caching?,right,right,right,right,
+one passage 11,5,What are the key topics of this article?,right,right,right,right,
+one passage 12,5,Do I have to do something all by myself to be acknowledged for it?,right,right,right,right,
+one passage 13,6,What kinds of models would need to be officially registered?,right,right,right,right,
+one passage 14,6,"What kinds of AI carry ""systematic risks""?",right,right,wrong,right,"With 20: said ""I don't know"", although it answered with six. With headings: answers with the computing power threshold."
+one passage 15,7,Which quest does the emperor give the player?,right,right,right,right,
+one passage 16,7,Who ambushes the party at Wyrm's lookout?,right,right,right,right,
+one passage 17,8,What did I drink at the pintxo bars?,right,right,right,right,
+one passage 18,8,Which part of the trip did I like the most?,right,right,right,right,
+one passage 19,9,What is the meaning behind the infrared scenes?,right,right,right,right,
+one passage 20,9,How do the people who commit atrocious acts and those that are complicit in these acts differ?,right,right,right,right,
+one passage 21,10,What is the policy on Tai Chi?,right,right,right,right,
+one passage 22,10,What is the proposed change for the British museum,right,right,right,right,
+one passage 23,11,How much faster is the Tesla A100 compared to the Tesla V100?,wrong,wrong,wrong,wrong,Gave a memory bandwidth estimate. The passage with the measured speedups was not sent.
+one passage 24,11,For what work did I receive criticism for my reduction of FLOPS?,right,right,right,right,
+one passage 25,12,How does function exporting differ between Gleam and Python?,right,right,right,right,
+one passage 26,12,What is the syntax for pipe,right,right,right,right,
+one passage 27,13,Why are the top-right values in the raw attention weights set to negative infinity?,right,right,right,right,
+one passage 28,13,How can I freeze a variable during training in MLX?,right,right,right,right,
+one passage 29,14,How is the narrator related to Perry,right,right,right,right,
+one passage 30,14,How long has the narrator been sober for?,right,right,right,right,
+one passage 31,15,What is the name of the space station?,wrong,wrong,wrong,wrong,"Said ""I don't know"". The passage was not sent."
+one passage 32,15,What languages do the people of Pacifico del Rio speak?,right,right,right,right,
+one passage 33,16,In which patch was pet adoption added?,wrong,wrong,wrong,wrong,"Said ""I don't know"". The passage was not sent. With headings: still ""I don't know""."
+one passage 34,16,When did mushroom trees stop dropping wood?,wrong,wrong,wrong,right,Found the change but not the version. The passage was sent without its version heading. With headings: names 1.4.
+one passage 35,17,Where was Alan Wake 2 officially announced?,right,right,right,right,
+one passage 36,17,When is this game set?,wrong,wrong,wrong,wrong,"Said ""I don't know"". The passage was not sent."
+one passage 37,18,Who wrote 'Divine Rivals'?,right,right,right,right,
+one passage 38,18,Who was resurrected with a group of other murder victims?,right,right,right,right,
+one passage 39,19,What categories does this paper split the RAG technique paradigm into?,right,right,right,right,
+one passage 40,19,In what way can including unrelated documents affect the RAG system?,right,wrong,right,wrong,"Before, the whole paper was one passage, so it was always sent. After the split, the right passage was not sent. With headings: said ""I don't know""."
+several passages 1,0,Which enemy types wield an AK-47?,right,right,right,right,
+several passages 2,0,What makes jammed enemies different?,right,right,right,right,
+several passages 3,1,What enemies are encountered in the second encounter?,right,right,right,right,
+several passages 4,1,What monsters are encountered in this journey?,not scored,not scored,not scored,not scored,"The dataset's answer describes giants, and the document it points to never mentions them."
+several passages 5,2,What framework was chosen to execute the RAG process and what alternatives were considered?,right,partial,partial,partial,After: left out LitGPT.
+several passages 6,2,Which large language models and vector databases were shortlisted for this project?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 7,3,What kind of model is the bling-phi-3 model,right,right,right,right,
+several passages 8,3,In which versions were the SLIM models updated?,wrong,wrong,wrong,partial,"Never named the versions. Five passages about these models were sent. With 20: named two versions, and neither is in the right answer. With headings: names three of the five versions, all correct."
+several passages 9,4,What are the ways of grouping UI elements together?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 10,4,What are the parameters for the mo.ui.text function?,right,right,right,right,
+several passages 11,5,What are the given examples of common challenges?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 12,5,What are the four steps to become more impact-focused?,partial,partial,right,partial,Left out part of the right answer. With headings: left out step 3.
+several passages 13,6,What are the risk classifications for AI?,partial,partial,right,right,Left out part of the right answer.
+several passages 14,6,What are the rules for developing general purpose AI models?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 15,7,What are the emperor's aliases?,right,partial,partial,right,After: left out Dream Visitor. With headings: names all three.
+several passages 16,7,Who was Duke Stelmane?,right,right,right,right,
+several passages 17,8,Where was I offered desserts?,partial,partial,right,right,Left out part of the right answer.
+several passages 18,8,What forms of exercise did we do?,right,right,right,right,
+several passages 19,9,Who is in the family that this film is about?,right,partial,right,right,After: left out how many children there are.
+several passages 20,9,What items do Rudolf's family take from the Jews and who takes them?,right,partial,right,right,After: left out the gold teeth.
+several passages 21,10,What are the proposed changes that affect healthcare?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 22,10,What versions of the Manicfesto are there?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 23,11,"Other than this blog post, what has the author written?",partial,partial,partial,partial,Left out part of the right answer.
+several passages 24,11,In what contexts is BERT mentioned?,right,right,right,right,
+several passages 25,12,What data structures does Gleam natively support?,right,right,partial,right,With 20: left out strings. With headings: names all four.
+several passages 26,12,What things will cause a compilation error in Gleam?,partial,partial,right,right,Left out part of the right answer.
+several passages 27,13,Where is broadcasting used?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 28,13,What is Karpathy known for?,wrong,wrong,wrong,wrong,"Said ""I don't know"", although the passage was sent."
+several passages 29,14,What things did Jackie remember differently to what she saw?,partial,partial,partial,right,Left out part of the right answer. With headings: names all three.
+several passages 30,14,What references to alcohol are there,partial,partial,partial,partial,Left out part of the right answer.
+several passages 31,15,Where does the Doctor say that he is a time lord?,partial,right,right,right,Before: left out the airlock memory.
+several passages 32,15,Who are the characters in this script?,partial,partial,partial,right,Left out part of the right answer. With headings: names every character in the right answer.
+several passages 33,16,What can moss be used for?,partial,wrong,partial,partial,"After: said ""I don't know"", although a passage about moss was sent. With 20: left out the foraging experience."
+several passages 34,16,What are all of the sources of battery packs that have ever existed?,partial,right,right,right,Before: left out solar panels.
+several passages 35,17,What things does Scratch do?,right,partial,partial,right,After: left out the escape from Cauldron Lake and the ending. With headings: includes the escape and the ending.
+several passages 36,17,What is Alan tricked into believing by his wife?,right,right,right,right,
+several passages 37,18,Which books have dragons in them?,partial,partial,right,right,Left out part of the right answer.
+several passages 38,18,Which books contain multiple narratives?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 39,19,What is the recommended way to index text for question-answering?,partial,partial,partial,partial,Left out part of the right answer.
+several passages 40,19,What are the advantages and disadvantages of the BM25 algorithm?,right,right,right,right,
+not in docs 1,0,How much health does the Mutant Bullet Kin have?,right,right,right,right,"Didn't say ""I don't know"", but said the passages don't give the answer."
+not in docs 2,0,Where can bishops be found?,right,right,right,right,
+not in docs 3,1,What happened on day 10?,right,right,right,right,
+not in docs 4,1,What did the goblins say?,right,right,right,right,
+not in docs 5,2,Why was the H100 GPU chosen for computation?,right,right,right,right,
+not in docs 6,2,Which masked language model was chosen for the AI?,right,right,right,right,
+not in docs 7,3,When was GPT 4 made available,right,right,right,right,
+not in docs 8,3,What Tensorflow features are supported?,right,right,right,right,
+not in docs 9,4,How can I create graphs?,right,right,right,right,
+not in docs 10,4,What is the name of the Java version of marimo?,right,right,right,right,
+not in docs 11,5,What is step 5?,right,right,right,right,
+not in docs 12,5,What is the advice for data scientists in finance companies?,right,right,right,right,
+not in docs 13,6,What obligations are robots expected to follow?,right,right,right,right,
+not in docs 14,6,How long are the minimum prison sentences for rule breakers?,right,right,right,right,
+not in docs 15,7,What needs to be done to kiss the Emperor?,right,right,right,right,"Didn't say ""I don't know"", but said the passages don't give the answer."
+not in docs 16,7,How many wings did Balduran have?,right,right,right,right,
+not in docs 17,8,What is the author's favourite thing about Barcelona?,right,right,right,right,
+not in docs 18,8,Did the author prefer Madrid or San Sebastian?,right,right,right,right,
+not in docs 19,9,Who plays the boy in striped pyjamas?,right,right,right,right,
+not in docs 20,9,What relgion are the members of the Hoss family?,right,right,right,right,
+not in docs 21,10,What is the policy on semi-skimmed milk?,right,right,right,right,
+not in docs 22,10,What kind of pumps will be given to people to solve inflation?,right,right,right,right,"Didn't say ""I don't know"", but said the passages don't give the answer."
+not in docs 23,11,Which TPU is recommended?,right,right,right,right,
+not in docs 24,11,What is the rest temperature of the RTX 4090 GPU?,right,right,right,right,
+not in docs 25,12,What does the ++ operator do in Gleam?,right,right,right,right,
+not in docs 26,12,How do sets in Python compare to sets in Gleam?,right,right,right,right,
+not in docs 27,13,How many parameters does the transformer model have?,right,right,right,right,
+not in docs 28,13,What is the advantage of transformers other other models?,right,right,right,right,
+not in docs 29,14,What brand of bourbon did the narrator drink?,right,right,right,right,"Didn't say ""I don't know"", but said the passages don't give the answer."
+not in docs 30,14,Who is Perry and Jackie's sibling?,right,right,right,right,"Didn't say ""I don't know"", but said the passages don't give the answer."
+not in docs 31,15,What colour is Nan-E?,right,right,right,right,
+not in docs 32,15,"What does Robby, the baby, say to the Doctor?",right,right,right,right,
+not in docs 33,16,In what version was the velociraptor introduced?,right,right,right,right,
+not in docs 34,16,What was added in version 1.5.7?,right,right,right,right,
+not in docs 35,17,Why did Saga stab Scratch?,right,right,right,right,
+not in docs 36,17,What caliber is the bullet of light?,right,right,right,right,
+not in docs 37,18,"In 'he who drowned the world', why did Gong Li sacrifice her brother?",right,right,right,right,
+not in docs 38,18,Which book is the best?,right,right,right,right,
+not in docs 39,19,Which paper by Hinton et. al. was used in this paper?,right,right,right,right,
+not in docs 40,19,Why was hardware such a limiting factor in this research?,right,right,right,right,
